@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · FocusHall</title>
+<meta name="description" content="How FocusHall handles your data: zero ads, no trackers, your focus data stays on your phone.">
+<style>
+  :root { --bg:#F7F6F2; --card:#FFFFFF; --text:#171A19; --muted:#59605E; --accent:#1E4D45; --line:#DAD5CC; --chip:#F2EFE9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0E1012; --card:#14171B; --text:#EFF2F1; --muted:#9CA6A3; --accent:#8CC8BA; --line:#2A3038; --chip:#1B1F25; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font: 16px/1.65 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { margin-bottom: 32px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: var(--accent); text-decoration: none; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 16px 0 8px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+  h3 { font-size: 1rem; margin: 24px 0 4px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  li { margin: 4px 0; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 20px 24px; }
+  .summary ul { margin: 8px 0 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  code { background: var(--chip); border-radius: 6px; padding: 1px 6px; font-size: .9em; }
+  nav { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .95rem; }
+  nav a { margin-right: 16px; }
+  @media (max-width: 520px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; }
+    td { border: 0; padding: 2px 0; } tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+    td:first-child { font-weight: 600; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="index.html">FocusHall</a>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective 4 December 2026 · App: FocusHall (<code>com.focushall.app</code>) on Google Play</p>
+</header>
+
+<div class="summary">
+  <strong>The short version</strong>
+  <ul>
+    <li>Zero ads. No analytics, no advertising IDs, no trackers. We never sell or rent your data.</li>
+    <li>Your sessions, goals, streaks and settings stay on your phone.</li>
+    <li>Only Rooms, purchases and the backups you switch on talk to a server, and only with the
+      small amount of data listed below.</li>
+    <li>You can delete your cloud data and sign-in at any time from inside the app.</li>
+  </ul>
+</div>
+
+<h2>Who we are</h2>
+<p>FocusHall is made by an independent developer ("we", "us"). For any privacy question or request,
+email <a href="mailto:barvonstars@gmail.com">barvonstars@gmail.com</a>.</p>
+
+<h2>Data that stays on your phone</h2>
+<p>Focus sessions (start, end, length, verified or not), goals, goal items and their progress,
+D-Day dates, streaks, the running timer and your settings are stored only in the app's private
+storage on your phone. We cannot see them.</p>
+
+<h2>Rooms (Firebase Realtime Database)</h2>
+<p>Silent Rooms run on Google Firebase Realtime Database, hosted in Singapore
+(<code>asia-southeast1</code>). There is no text chat. Data is written only while you use Rooms:</p>
+<table>
+  <thead><tr><th>What</th><th>Data</th><th>How long</th></tr></thead>
+  <tbody>
+    <tr><td>Your desk</td><td>Desk name (up to 18 letters or digits), goal tag (up to 24 characters),
+      the time you sat down, whether your focus is verified, the time you left the app or put the
+      phone down, your honest focus time today (minutes only), when the desk was last updated, and your
+      random user ID.</td>
+      <td>Deleted when you leave the room. If the app is closed without leaving, the desk is hidden
+      from everyone once it goes stale (30 minutes in another app, 4 hours with the phone down, or
+      24 hours in total) and deleted the next time anyone opens that room.</td></tr>
+    <tr><td>Cheers</td><td>Which of the 3 icon cheers was sent, when, and the sender's and receiver's user IDs.</td>
+      <td>Removed when the receiver leaves the room.</td></tr>
+    <tr><td>Private Friend Rooms (Pro)</td><td>The 6-digit code, the creator's user ID and creation time.</td>
+      <td>Freed when the last person leaves.</td></tr>
+    <tr><td>Nickname reports</td><td>The reported desk name, the room, the time, your user ID and the
+      reported person's user ID.</td>
+      <td>Kept for moderation. Reports you filed are deleted with your account.</td></tr>
+  </tbody>
+</table>
+<p>Everyone in the same room can see the desks in it (name, goal tag, timer, verified dot). In Rooms,
+others see your honest focus time today (minutes only). Database rules only let you write your own
+desk.</p>
+
+<h2>Sign-in (Firebase Authentication)</h2>
+<ul>
+  <li><strong>Anonymous by default.</strong> When you first open Rooms, Firebase creates a random user
+    ID. No name, email or phone number is needed.</li>
+  <li><strong>Sign in with Google (optional).</strong> If you choose it (through Android Credential
+    Manager), Firebase receives your Google account's email address, name, profile photo link and
+    Google account ID, so you keep the same Rooms identity on a new phone. The app shows your email in
+    Settings; it is never shown to other people.</li>
+</ul>
+
+<h2>Purchases (Google Play and RevenueCat)</h2>
+<p>FocusHall Pro is sold through Google Play Billing. We use RevenueCat to check whether you have
+Pro. RevenueCat receives a random app user ID (not linked to your Firebase or Google account), your
+purchase details (product, price, currency, dates, and the Google Play purchase token), basic device
+and app information (Android version, app version, store country and language) and, as with any
+internet request, your IP address. Google Play handles payment; we never see your card or bank
+details. Purchase records are kept by Google and RevenueCat as needed for billing, tax and legal
+reasons.</p>
+
+<h2>Backups</h2>
+<ul>
+  <li><strong>Android Auto Backup.</strong> Android copies the app's database and settings to your own
+    Google account backup (handled by Google, up to 25 MB), so they return on a new phone. The running
+    timer, Drive permission and sign-in are left out. You control this in your phone's Settings.</li>
+  <li><strong>File backup (.json).</strong> Export and Import use Android's file picker. The file goes
+    only where you choose. FocusHall has no storage permission.</li>
+  <li><strong>Google Drive sync (Pro, optional).</strong> Uses only the <code>drive.appdata</code>
+    permission: one file, <code>focushall-backup.json</code>, in a hidden app-only folder of
+    <em>your</em> Google Drive, updated once a day. FocusHall cannot see any of your other Drive files,
+    and the file never reaches our servers.</li>
+</ul>
+
+<h2>When you contact us</h2>
+<p>If you email us (Send Feedback or Report a Problem), we receive your email address and message.
+Report a Problem adds your app version, Android version and phone model; you can see and edit this
+before sending. We use it only to reply and to fix problems.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Internet and network state: Rooms, purchases and Drive sync.</li>
+  <li>Do Not Disturb access: asked for only if you tap the DND chip, to silence notifications during a session.</li>
+  <li>Wake lock: Flip Guard turns the screen off while the phone is face-down.</li>
+  <li>Google Play Billing: Pro purchases.</li>
+</ul>
+<p>FocusHall does not use location, contacts, camera, microphone, photos or files on your phone.</p>
+
+<h2>How we protect data</h2>
+<p>All network traffic is encrypted (HTTPS/TLS). Firebase security rules limit what each user can read
+and write. We keep as little data as possible and delete Rooms data as soon as it is no longer needed.</p>
+
+<h2>Your choices and deletion</h2>
+<p>Use <strong>Settings → Delete Account &amp; All Cloud Data</strong> in the app, or follow the steps on
+the <a href="delete-account.html">Delete your account</a> page. You can also export, import or erase
+your local data at any time.</p>
+
+<h2>Children</h2>
+<p>FocusHall is not directed to children under 13 and we do not knowingly collect their personal data.
+If you think a child has given us data, email us and we will delete it.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and its effective date. Important changes will
+also be mentioned in the app's release notes.</p>
+
+<nav>
+  <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="delete-account.html">Delete your account</a>
+</nav>
+</main>
+</body>
+</html>
